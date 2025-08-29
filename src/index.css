@@ -1,0 +1,10 @@
+@import "tailwindcss";
+/* @import url('https://fonts.cdnfonts.com/css/gilroy'); */
+
+* {
+  font-family: 'Gilroy';
+}
+
+::selection {
+  color: rgb(232, 145, 47);
+}
